@@ -1,0 +1,21 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'com.platform.deviceattestation'
+version = '0.1.0'
+
+android {
+  namespace "com.platform.deviceattestation"
+  defaultConfig {
+    versionCode 1
+    versionName "0.1.0"
+    consumerProguardFiles 'consumer-rules.pro'
+  }
+}
+
+dependencies {
+  implementation "com.google.android.play:integrity:1.5.0"
+  compileOnly "io.sentry:sentry-android:8.64.0"
+}

@@ -1,0 +1,19 @@
+require 'json'
+
+package = JSON.parse(File.read(File.join(__dir__, '..', 'package.json')))
+
+Pod::Spec.new do |s|
+  s.name           = 'DeviceAttestation'
+  s.version        = package['version']
+  s.summary        = package['description']
+  s.description    = package['description']
+  s.author         = 'Tayfun Yasar'
+  s.homepage       = 'https://github.com/tayfunyasar/expo-device-attestation'
+  s.license        = { :type => package['license'] }
+  s.platforms      = { :ios => '16.4' }
+  s.source         = { :git => 'https://github.com/tayfunyasar/expo-device-attestation.git', :tag => "v#{s.version}" }
+  s.static_framework = true
+  s.dependency 'ExpoModulesCore'
+  s.source_files = '**/*.{h,m,mm,swift,hpp,cpp}'
+  s.frameworks = 'DeviceCheck', 'CryptoKit'
+end

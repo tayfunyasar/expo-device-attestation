@@ -1,0 +1,39 @@
+{
+  "name": "expo-device-attestation",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Expo module for Apple App Attest and Google Play Integrity device attestation, including Play Integrity remediation dialog support.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tayfunyasar/expo-device-attestation.git"
+  },
+  "keywords": ["expo", "react-native", "app-attest", "play-integrity", "device-attestation"],
+  "packageManager": "pnpm@12.14.0",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./app.plugin.js": "./app.plugin.js",
+    "./package.json": "./package.json"
+  },
+  "files": ["android", "ios", "src", "expo-module.config.json", "app.plugin.js"],
+  "scripts": {
+    "lint": "eslint . --max-warnings 0",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "@types/react": "19.3.0",
+    "eslint": "^9.39.2",
+    "eslint-config-expo": "~58.0.4",
+    "expo": "~58.0.26",
+    "react": "19.3.1",
+    "react-native": "0.88.1",
+    "typescript": "^6.0.3"
+  }
+}
